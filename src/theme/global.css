@@ -1,0 +1,69 @@
+:root {
+  --font-family: "SF Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Helvetica Neue", Arial, sans-serif;
+  --radius: 16px;
+  --space: 24px;
+  --color-bg: #fafbfc;
+  --color-card: #fff;
+  --color-accent: #0a84ff;
+  --color-text: #222;
+  --color-muted: #888;
+  --shadow-card: 0 4px 16px rgba(0,0,0,0.04);
+}
+[data-theme="dark"] {
+  --color-bg: #111;
+  --color-card: #222;
+  --color-accent: #64d2ff;
+  --color-text: #fff;
+  --color-muted: #aaa;
+}
+body {
+  font-family: var(--font-family);
+  background: var(--color-bg);
+  color: var(--color-text);
+  margin: 0;
+  min-height: 100vh;
+}
+.app-root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--space);
+  gap: var(--space);
+}
+.upload-card, .data-profile, .dashboard, .visual-suggestion {
+  background: var(--color-card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+  padding: var(--space);
+  margin-bottom: var(--space);
+}
+.upload-btn, .export-toolbar button {
+  background: var(--color-accent);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius);
+  padding: 0.75em 2em;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.upload-btn:focus, .export-toolbar button:focus {
+  outline: 2px solid var(--color-accent);
+}
+.export-toolbar {
+  display: flex;
+  gap: var(--space);
+  justify-content: center;
+  margin-bottom: var(--space);
+}
+.privacy-note {
+  margin-top: 8px;
+  color: var(--color-muted);
+}
+.error-message {
+  color: #ff3b30;
+  background: #fff0f0;
+  padding: 8px 16px;
+  border-radius: var(--radius);
+  margin-bottom: var(--space);
+}
